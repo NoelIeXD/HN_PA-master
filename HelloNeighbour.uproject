@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "4.8",
+	"Category": "",
+	"Description": "Hello Neighbor pre-alpha, rebuilt as an editable UE 4.8 project from the cooked game files",
+	"Modules": [
+		{
+			"Name": "HelloNeighbour",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "HelloNeighbourTools",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
